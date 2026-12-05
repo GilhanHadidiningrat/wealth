@@ -1,4 +1,4 @@
-WEALTH 💰
+#WEALTH 💰
 
 AI-Powered Personal Finance Assistant
 
